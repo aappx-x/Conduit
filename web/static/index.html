@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conduit — Messaging &amp; Communication Hub</title>
+  <link rel="icon" href="/conduit.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#overview">
+      <img src="/conduit.svg" alt="" width="40" height="40">
+      <div><strong>Conduit</strong><small>Communication hub</small></div>
+    </a>
+    <nav aria-label="Workspace" id="nav"></nav>
+    <a href="#integrations" class="rail-status"><span class="dot"></span><span id="rail-status">Checking bridge…</span></a>
+  </aside>
+  <main>
+    <header class="topbar"><span>Workspace <span aria-hidden="true">/</span> <strong id="crumb">Overview</strong></span><span id="connection" class="chip" role="status">Checking…</span></header>
+    <section class="workspace" id="workspace" aria-label="Current workspace"></section>
+  </main>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
